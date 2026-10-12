@@ -110,22 +110,40 @@
 
 .j18m-scroll-top {
   position: fixed;
-  right: 1.25rem;
-  bottom: 1.25rem;
-  z-index: 60;
-  display: grid;
-  place-items: center;
-  width: 2.9rem;
-  height: 2.9rem;
-  border: 1px solid #3f3f46;
-  border-radius: 999px;
-  background: #09090b;
-  color: white;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 50;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.75rem;
+
+  background: #ffffff;
+  color: #000000;
+
+  border: 1px solid #ffffff;
+  border-radius: 0;
+
+  box-shadow: 4px 4px 0px 0px rgba(82, 82, 91, 1);
+
   cursor: pointer;
-  transition: transform .2s ease, background .2s ease;
+
+  transition:
+    background-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
 }
-.j18m-scroll-top:hover { transform: translateY(-3px); background: #27272a; }
+
+.j18m-scroll-top:hover {
+  background: #e4e4e7;
+}
+
+.j18m-scroll-top:active {
+  box-shadow: none;
+  transform: translate(2px, 2px);
+}
 
 .j18m-button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.8rem; padding: .8rem 1.25rem; border: 1px solid transparent; border-radius: var(--j18m-radius-control); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
 .j18m-button:hover { transform: translateY(-1px); }
