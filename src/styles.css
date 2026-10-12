@@ -182,3 +182,122 @@
   .j18m-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .j18m-footer__brand { grid-column: 1 / -1; }
 }
+
+/* General Navbar */
+.j18m-navbar__account {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.j18m-navbar__account-button,
+.j18m-navbar__auth-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--j18m-text, #f4f4f5);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.j18m-navbar__account-button {
+  padding: 0.55rem 0.65rem;
+}
+
+.j18m-navbar__auth-button {
+  padding: 0.65rem 0.85rem;
+  border-color: #3f3f46;
+  border-radius: 0.4rem;
+}
+
+.j18m-navbar__account-button:hover,
+.j18m-navbar__auth-button:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: #52525b;
+}
+
+.j18m-navbar__account-menu {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  z-index: 70;
+  width: 15rem;
+  padding: 0.5rem 0;
+  border: 1px solid #3f3f46;
+  border-radius: 0.55rem;
+  background: #18181b;
+  color: #f4f4f5;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.j18m-navbar__account-details {
+  padding: 0.6rem 0.9rem 0.8rem;
+  border-bottom: 1px solid #3f3f46;
+  overflow-wrap: anywhere;
+}
+
+.j18m-navbar__account-details p {
+  margin: 0.15rem 0;
+  font-size: 0.78rem;
+}
+
+.j18m-navbar__account-details p + p {
+  color: #a1a1aa;
+}
+
+.j18m-navbar__account-logout {
+  display: block;
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 0;
+  background: transparent;
+  color: #fca5a5;
+  text-align: left;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.j18m-navbar__account-logout:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.j18m-mobile-nav__account {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid #3f3f46;
+}
+
+.j18m-mobile-nav__account-label {
+  color: #a1a1aa;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.j18m-mobile-nav__auth-button {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  padding: 0.85rem 1rem;
+  border: 1px solid #3f3f46;
+  border-radius: 0.45rem;
+  background: #27272a;
+  color: #fafafa;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.j18m-mobile-nav__auth-button:hover {
+  background: #3f3f46;
+}
+

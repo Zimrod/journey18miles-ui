@@ -1,4 +1,4 @@
-// components/Navbar.tsx
+// components/VideoEngineNavbar.tsx
 'use client';
 
 import { useState } from 'react';
