@@ -1,7 +1,7 @@
 export { Navbar } from "./components/Navbar";
 export type { NavbarProps, NavLink, NavbarAction } from "./components/Navbar";
 export { VideoEngineNavbar } from "./components/VideoEngineNavbar";
-export { Footer, defaultProducts } from "./components/Footer";
+export { Footer } from "./components/Footer";
 export type { FooterProps, FooterLinkGroup, FooterLink } from "./components/Footer";
 export { ScrollToTop } from "./components/ScrollToTop";
 export { Button } from "./components/Button";
