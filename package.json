@@ -1,6 +1,6 @@
 {
   "name": "@journey18miles/ui",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "description": "Shared design system and common components for Journey 18 Miles websites",
   "license": "UNLICENSED",
   "private": false,
@@ -18,10 +18,12 @@
   },
   "peerDependencies": {
     "lucide-react": ">=0.400.0",
+    "next": ">=13.4.0",
     "react": "^18.2.0 || ^19.0.0",
     "react-dom": "^18.2.0 || ^19.0.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.5",
     "@types/react": "^19.0.0",
     "tsup": "^8.3.5",
     "typescript": "^5.7.2"
@@ -29,8 +31,8 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
     },
     "./styles.css": "./src/styles.css"
   }

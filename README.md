@@ -149,3 +149,15 @@ If a repository deploy key cannot be provided securely to the Render build envir
 - Major (`v2.0.0`): breaking component API or styling changes.
 
 Update each product dependency explicitly, test it, then deploy that product independently.
+
+## Video-engine-only authentication
+
+Use `VideoEngineNavbar`, `AuthProvider`, `AuthModal` and `useAuth` only in the video-engine site. Other product sites should use the regular `Navbar`, which has no account menu or credits display.
+
+The supplied authentication files use the existing video engine endpoints: `/api/auth/me`, `/api/user/credits`, `/api/auth/login`, `/api/auth/register`, and `/api/auth/forgot-password`, plus the `authToken` localStorage key. This package does not implement those backend endpoints.
+
+`AuthModal` uses `next/navigation` and Tailwind utility classes. The video-engine site must retain compatible Next.js and Tailwind configuration and ensure Tailwind scans package source if those classes are not included in generated CSS.
+
+## Footer product links
+
+`Footer` has a configurable `products` prop and defaults to the planned portfolio list. The URLs are proposed domains; change them if a product domain is not live. Pass `products={[]}` to hide the product list on a product-specific footer.
